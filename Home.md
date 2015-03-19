@@ -19,3 +19,4 @@
 * http://formvalidation.io/getting-started/
 * [niceue/validator](https://github.com/niceue/validator)
 * [sofish/validator.js](https://github.com/sofish/validator.js)
+* https://github.com/rickharrison/validate.js
